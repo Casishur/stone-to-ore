@@ -1,0 +1,53 @@
+---------------------------------------------------------------------------------------------------
+0.0.31
+Steam wird nun benötigt
+Den Ressourcen gewinn leicht erhöht.
+Die Zeiten etwas angepasst.
+Mit Steam und Kohle kann man geringe mengen Öl erzeugen.
+---------------------------------------------------------------------------------------------------
+0.0.41 (1.0)
+Gleiche Version wie die 0.0.31 nur updatet für 1.0
+---------------------------------------------------------------------------------------------------
+0.0.42 (1.1)
+
+0.0.43 some bugfixes
+---------------------------------------------------------------------------------------------------
+0.0.50
+Es wurde ein Rezept hinzugefügt Stein Staub. Steinstaub wird nun anstelle von stein in der Chemiefabrik hergestellt
+
+Und für Stein wird eine Montagemaschine benötigt .
+
+die restlichen Rezepte bleiben unverändert
+
+Eine Forschung wurde hinzugefügt Barren pressen ist aber Work in pogress (WIP)
+einige Rezepte sind zurzeit noch deaktivert Z.b Barren
+---------------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------------
+0.0.31
+Steam is now required
+Increased the resource gain slightly.
+Adjusted the times a bit.
+With steam and coal you can produce small amounts of oil.
+---------------------------------------------------------------------------------------------------
+0.0.41 (1.0)
+Same version as the 0.0.31 only updated for 1.0
+---------------------------------------------------------------------------------------------------
+0.0.42 (1.1)
+
+0.0.43 some bugfixes
+---------------------------------------------------------------------------------------------------
+0.0.50
+A recipe stone dust was added. Stone dust is now produced instead of stone in the chemical factory
+
+And stone requires an assembly machine
+
+the rest of the recipes remain unchanged
+
+One research was added ingot pressing but it is work in pogress (WIP)
+
+some recipes are currently still deactivated e.g. ingots
+---------------------------------------------------------------------------------------------------
+
+
+translated with deepl
