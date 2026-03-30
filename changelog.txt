@@ -1,19 +1,19 @@
 ---------------------------------------------------------------------------------------------------
-0.0.31
+Version  0.0.31
 Steam wird nun benötigt
 Den Ressourcen gewinn leicht erhöht.
 Die Zeiten etwas angepasst.
 Mit Steam und Kohle kann man geringe mengen Öl erzeugen.
 ---------------------------------------------------------------------------------------------------
-0.0.41 (1.0)
+Version  0.0.41 (1.0)
 Gleiche Version wie die 0.0.31 nur updatet für 1.0
 ---------------------------------------------------------------------------------------------------
-0.0.42 (1.1)
+Version  0.0.42 (1.1)
 
-0.0.43 some bugfixes
+Version 0.0.43 some bugfixes 
 ---------------------------------------------------------------------------------------------------
-0.0.50
-Es wurde ein Rezept hinzugefügt Stein Staub. Steinstaub wird nun anstelle von stein in der Chemiefabrik hergestellt
+Version 0.0.50
+Es wurde ein Rezept hinzugefügt Stein Staub. Steinstaub wird nun anstelle von Stein in der Chemiefabrik hergestellt
 
 Und für Stein wird eine Montagemaschine benötigt .
 
@@ -22,22 +22,85 @@ die restlichen Rezepte bleiben unverändert
 Eine Forschung wurde hinzugefügt Barren pressen ist aber Work in pogress (WIP)
 einige Rezepte sind zurzeit noch deaktivert Z.b Barren
 ---------------------------------------------------------------------------------------------------
+Version  0.0.51 
+Ab 0.0.51 wird der Mod als Coremod für späteren mods verwendet. 
+Forschungsbaum für die Steine herstellung sowie Erz herstellung wurde hinter die Erweiterte Ölverarbeitung verschoben
+Zeiten für die Stein zu Erzverarbeitung angepasst. etwas erhöht.
+Das Forschungsbild für die Forschung Barren gießen angepasst 
+es wurde eine Anlage hinzugefügt, die Zahnräder Wesentlich schneller als der Montagemaschine herstellen kann aber langsamer als die Montagemaschine 3.
+es wurde eine Anlage hinzugefügt, Barrengießerrei.
+Barren pressen (Barren gießen). aus den Erz können nun Barren gegossen werden. 10 Erz ergeben 1 barren. sie kann man in jeder Montagemaschine in platten umwandeln.
+10 Eisen Erz --> 1 Eisenbarren --> 10 Eisenplatten 
+10 Kupfer Erz --> 1 Kupferbarren --> 10 Kupferplatten
+10 Stahlträger --> 1 Stahlbarren --> 10 Stahlträger
+Eine Waffe Wurde hinzugefügt Sägeblatt Werfer. sie hat einen Hohen Schaden aber eine relativ niedrige reichweite
+
+Geplantes Gebaude: Verdampfungsanlage (Ersetzt Später den derzeitigen rezept umweg über die Chemiefabrik).
+DE Lokalisierung hinzugefügt.
+---------------------------------------------------------------------------------------------------
+Version 0.0.52
+ein Fix, der durch eine Typo im dateinamen versursacht worden ist sawbladelauncher64.png --> sawbladelauncher64.png
+---------------------------------------------------------------------------------------------------
+Version 0.0.53
+Eines der Rezepte (Stein aus Steinstaub) war mit der hand herstellbar. Das war nicht so vorgesehen
+Die herstellungsdauer der barren wurde etwas angehoben auf 60 sekunden.
+Man kann nun aus Eisenerz und Kohle 5 zu 1 verhältnis stahlbarren herstellen. 80 Sekunden (50 eisenerz und 10 Kohle)
+Der Evaporator ist nun verfügbar und übernimmt das Rezept für Steinstaub aus der Chemiefrabrik. Dafür wurde das rezepit aus der Chemiefrabrik entfernt
+Das Mod vorschaubild wurde abgeändert
+---------------------------------------------------------------------------------------------------
+Version 0.2.63
+
+Lediglich eine Versions änderung zu Factorio 2.0
+
+
+ältere Spielstände aus der 1.x können Geladen werden. aber es kann sein, das die aus "Stone to Ore" Gebauten Anlagen weg sind und neu errichtet werden müssen :-/
+Der Evaporator (Verdampfer) wurde von Montageanlage zu Ofen geändert. ( Montageanlage hat den gewünschten Effekt nicht )
+Der Evaporator hat eine Pollution Absorption von -5 während des verarbeiten des Rezepts.
+Ein paar fixes bezüglich auf Texturen und Icons
+
+Schwirigkeitsgrad Rezept des Sägeblattswerfers entfernt.
+
+*Space Age*
+Die Anlagen Können derzeit nur waren nur in einfacher Qualität herstellen.
+
+
+*note
+Eigentlich sollte die anlage nur in Bereichen Funktionieren, wo Umweltverschmutzung vorhanden ist funktionieren und wie die Nester die Pollution absorbieren und mithilfe von Wasser in diesen den Steinstaub
+umwandeln ( das das verfahren geht zurzeit nicht, bzw ich habe es noch nicht herausgefunden. )
+
+  
+---------------------------------------------------------------------------------------------------
+Version 0.2.65
+Fix 		:missing.recipe Keys
+Fix		:das Rezept Zahnrad Maschine stellte 3 Zahnradmaschinen her. Nun 1
+FiX		:Kupferbarren benötigten fälschlicherweise 1 Kupfererz anstelle von 10 in der Barrengießerrei
+verbessert	:der Evaporator hat nun eine verschmutzungs absorption von -15 anstelle von -5. Lässt sich erhöhen und senken mit Modulen
+		 Geschwindkeitsmodul erhöht die absorption
+		 Effizienz module Senken sie bis zu einem minimum von -3/m.
+hinzugefügt	:Alternatives Beton Rezept, anstelle von 2 Eisen Erz werden 50 Steinstaub benötigt
+Hinzugefügt	:Zahnrad Maschine, Barrengießerrei und Evaporator können nun wieder Module verwenden	
+---------------------------------------------------------------------------------------------------
 
 ---------------------------------------------------------------------------------------------------
-0.0.31
+
+
+
+
+---------------------------------------------------------------------------------------------------
+Version  0.0.31
 Steam is now required
 Increased the resource gain slightly.
 Adjusted the times a bit.
 With steam and coal you can produce small amounts of oil.
 ---------------------------------------------------------------------------------------------------
-0.0.41 (1.0)
+Version  0.0.41 (1.0)
 Same version as the 0.0.31 only updated for 1.0
 ---------------------------------------------------------------------------------------------------
-0.0.42 (1.1)
+Version  0.0.42 (1.1)
 
 0.0.43 some bugfixes
 ---------------------------------------------------------------------------------------------------
-0.0.50
+Version  0.0.50
 A recipe stone dust was added. Stone dust is now produced instead of stone in the chemical factory
 
 And stone requires an assembly machine
@@ -48,6 +111,64 @@ One research was added ingot pressing but it is work in pogress (WIP)
 
 some recipes are currently still deactivated e.g. ingots
 ---------------------------------------------------------------------------------------------------
+Version  0.0.51 the mod is used as a coremod for later mods. 
+Research tree for the stone production as well as ore production was moved behind the Advanced Oil Processing.
+Times for the stone to ore processing adjusted. slightly increased.
+adjusted the research image for the research ingot casting 
+added a facility that can produce gears much faster than the assembly machine but slower than the assembly machine 3.
+a plant was added, ingot foundry.
+Ingot pressing (ingot casting). ingots can now be cast from the ore. 10 ores make 1 ingot. they can be turned into slabs in any assembly machine.
+10 iron ore --> 1 iron ingot --> 10 iron plates 
+10 copper ore --> 1 copper ingot --> 10 copper plates
+10 steel plates --> 1 steel ingot --> 10 steel plates
+Added a weapon Saw Blade Launcher. It has a high damage but a relatively low range.
+
+Planned building: Evaporation plant (Replaces later the current recipe detour via the chemical plant).
+---------------------------------------------------------------------------------------------------
+Version  0.0.52
+am small Typo fix with missing graphic Sawbladelauncher64.png --> sawbladelauncher64.png
+---------------------------------------------------------------------------------------------------
+Version 0.0.53
+One of the recipes (stone from stone dust) could be made by hand. This was not intended
+The production time of the ingots was increased slightly to 60 seconds.
+You can now make steel ingots from iron ore and coal in a 5 to 1 ratio. 80 seconds (50 iron ore and 10 coal)
+The evaporator is now available and takes over the recipe for stone dust from the chemistry. The recipe has been removed from the chemistry.
+The mod preview image has been changed
+
+---------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+
+Version 0.2.63
 
 
-translated with deepl
+Only one version change to Factorio 2.0
+
+
+Older savegames from 1.x can be loaded, but it is possible that the machines built from ‘Stone to Ore’ are gone and have to be rebuilt :-/
+The evaporator has been changed from assembly plant to furnace. ( Assembly plant does not have the desired effect )
+The Evaporator has  a Pollution Absorption of -5 while processing the recipe.
+A few fixes regarding textures and icons
+
+Removed the difficulty of the sawblade launcher recipe.
+
+*Space Age
+The machines can currently only produce goods in simple quality.
+
+
+*note
+Actually, the plant should only work in areas where pollution is present and how the nests absorb the pollution and convert the stone dust with the help of water in them.
+(this process is currently not possible, or I haven't found out yet. )
+
+Translated with DeepL.com (free version)
+---------------------------------------------------------------------------------------------------
+Version 0.2.65
+Fix 	:missing.recipe.name.Keys
+Fix 	:the gear machine recipe made 3 gear machines instead of 1. Now 1
+Fix	:Copper ingots incorrectly required 1 copper ore instead of 10 in the ingot forge
+improved: the evaporator now has a pollution absorption of -15 instead of -5. Can be increased and decreased with modules
+	  Speed module increases the absorption
+	  Efficiency modules lower it to a minimum of -3/m.
+Added 	:Alternative concrete recipe, instead of iron ore 50 stone dust is needed
+Added 	:Gear machine, ingot forge and evaporator can now use modules again
+
+---------------------------------------------------------------------------------------------------
