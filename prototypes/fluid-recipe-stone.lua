@@ -3,10 +3,10 @@ data:extend(
 {
   {
     type = "recipe",
-    name = "Iron Ore",
+    name = "Iron-Ore2",
     category = "chemistry",
-    energy_required = 2,
-    enabled = true,
+    energy_required = 15,
+    enabled = false,
     ingredients =
     {
       {type="item", name="stone", amount=25},
@@ -25,10 +25,10 @@ data:extend(
   },
   {
     type = "recipe",
-    name = "copper Ore",
+    name = "copper-Ore2",
     category = "chemistry",
-    energy_required = 2,
-    enabled = true,
+    energy_required = 15,
+    enabled = false,
     ingredients =
     {
       {type="item", name="stone", amount=25},
@@ -47,10 +47,10 @@ data:extend(
   },
   {
     type = "recipe",
-    name = "uran Ore",
+    name = "uran-Ore2",
     category = "chemistry",
-    energy_required = 10,
-    enabled = true,
+    energy_required = 30,
+    enabled = false,
     ingredients =
     {
       {type="item", name="stone", amount=50},
@@ -69,10 +69,10 @@ data:extend(
   },
   {
     type = "recipe",
-    name = "coal Ore",
+    name = "coal-Ore2",
     category = "chemistry",
-    energy_required = 2,
-    enabled = true,
+    energy_required = 10,
+    enabled = false,
     ingredients =
     {
       {type="item", name="stone", amount=20},
@@ -91,10 +91,10 @@ data:extend(
   },
   {
     type = "recipe",
-    name = "crude-oil",
+    name = "crude-oil2",
     category = "chemistry",
-    enabled = true,
-    energy_required = 5,
+    enabled = false,
+    energy_required = 8,
     ingredients =
     {
       {type="item", name="coal", amount=100},
@@ -109,26 +109,33 @@ data:extend(
       primary = {r = 0.0, g = 0.0, b = 0.0, a = 0.000}, -- #7f7f7f00
       secondary = {r = 0.0, g = 0.0, b = 0.0, a = 0.000}, -- #66666600
       tertiary = {r = 0.0, g = 0.0, b = 0.0, a = 0.000}, -- #4d4d4d00
-    },
-
-
-
+    }
   },
     {
-    type = "recipe-category",
-    name = "evaporator"
+    type = "recipe",
+    name = "evaporator",
+    energy_required = 5,
+    enabled = false,
+    ingredients =
+    {
+     {type = "item", name = "steel-bar", amount = 5},
+     {type = "item", name = "iron-gear-wheel", amount = 5},
+     {type = "item", name = "electronic-circuit", amount = 5},
+     {type = "item", name = "pipe", amount = 5}
+    },
+    results= 
+    { {type ="item", name = "evaporator", amount =1} }
   },
-
-
 {
     type = "recipe",
-    name = "evaporator", -- verdampfer, verdampft das Wasser solange, bis rückstände wie Staub entstehen.
+    name = "stone-dust", -- verdampfer, verdampft das Wasser solange, bis rückstände wie Staub entstehen.
+    category = "evaporator",
+    subgroup = "Stone-To_ores",
     icon = "__StoneToOre__/graphics/assets/ressources/dust-32px.png",
     icon_size = 32,
-    emissions_per_tick = -0.6,
-    emissions_multiplier = -0.05,
-    category = "chemistry",  
-    energy_required = 10,
+    emissions_per_minute =  { pollution = -5 }, 
+    enabled = true,
+    energy_required = 15,
     ingredients =
     {
       {type = "fluid", name = "water", amount = 20000},  -- << a timer
@@ -140,6 +147,19 @@ data:extend(
     icon = "__StoneToOre__/graphics/assets/ressources/dust-32px.png",
     order = "g[evaporator]-b[stone-dust]",
   },
+  {
+    type = "recipe",
+    name = "concrete2",
+    energy_required = 10,
+    enabled = false,
+    category = "advanced-crafting",
+    ingredients =
+    {
+      {type = "item", name = "stone-brick", amount = 5},
+      {type = "item", name = "stone-dust", amount = 75},
+      {type = "fluid", name = "water", amount = 100}
+    },
+    results = {{type="item", name="concrete", amount=10}}
+  },
 
 })
-
