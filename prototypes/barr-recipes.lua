@@ -2,7 +2,7 @@ data:extend({
   {
     type = "recipe",
     name = "stone2",
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     enabled = false,
 
     --    ingredients =
@@ -60,7 +60,7 @@ data:extend({
   {
     type = "recipe",
     name = "copper-bar",
-    category = "bar-forging",
+    categories = {"bar-forging"},
     energy_required = 60.2,
     ingredients =     {
       {type="item", name="copper-ore", amount=10},
@@ -73,7 +73,7 @@ data:extend({
   {
     type = "recipe",
     name = "iron-bar",
-    category = "bar-forging",
+    categories = {"bar-forging"},
     energy_required = 60.2,
     ----
        ingredients = 
@@ -92,7 +92,7 @@ data:extend({
   {
     type = "recipe",
     name = "steel-bar", -- direct recipe for steel bars 
-    category = "bar-forging",
+    categories = {"bar-forging"},
     energy_required = 80.5,
     enabled = true,
     ingredients = {{type="item", name="iron-ore", amount=50}, -- iron ore 5 to 1 coal
@@ -105,7 +105,7 @@ data:extend({
   {
     type = "recipe",
     name = "copper-plate2",
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     energy_required = 20.2,
     ingredients = {{type="item", name="copper-bar", amount=1}},
     results =
@@ -116,7 +116,7 @@ data:extend({
   {
     type = "recipe",
     name = "iron-plate2",
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     energy_required = 20.2,
     ingredients = {{type="item", name="iron-bar", amount=1}},
     results =
@@ -127,7 +127,7 @@ data:extend({
   {
     type = "recipe",
     name = "steel-plate2",
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     energy_required = 20.2,
     enabled = true,
     ingredients = {{type="item", name="steel-bar", amount=1}},

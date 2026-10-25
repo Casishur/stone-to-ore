@@ -3,7 +3,7 @@ data:extend({
   {
     type = "recipe",
     name = "iron-gear-wheel2",
-    category = "Stone-To_ores",
+    categories = {"Stone-To_ores"},
     subgroup = "Stone-To_ores",
     enabled = true,
     ingredients =

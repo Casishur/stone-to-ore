@@ -4,7 +4,7 @@ data:extend(
   {
     type = "recipe",
     name = "Iron-Ore2",
-    category = "chemistry",
+    categories = {"chemistry"},
     energy_required = 15,
     enabled = false,
     ingredients =
@@ -26,7 +26,7 @@ data:extend(
   {
     type = "recipe",
     name = "copper-Ore2",
-    category = "chemistry",
+    categories = {"chemistry"},
     energy_required = 15,
     enabled = false,
     ingredients =
@@ -48,7 +48,7 @@ data:extend(
   {
     type = "recipe",
     name = "uran-Ore2",
-    category = "chemistry",
+    categories = {"chemistry"},
     energy_required = 30,
     enabled = false,
     ingredients =
@@ -70,7 +70,7 @@ data:extend(
   {
     type = "recipe",
     name = "coal-Ore2",
-    category = "chemistry",
+    categories = {"chemistry"},
     energy_required = 10,
     enabled = false,
     ingredients =
@@ -92,7 +92,7 @@ data:extend(
   {
     type = "recipe",
     name = "crude-oil2",
-    category = "chemistry",
+    categories = {"chemistry"},
     enabled = false,
     energy_required = 8,
     ingredients =
@@ -129,7 +129,7 @@ data:extend(
 {
     type = "recipe",
     name = "stone-dust", -- verdampfer, verdampft das Wasser solange, bis rückstände wie Staub entstehen.
-    category = "evaporator",
+    categories = {"evaporator"},
     subgroup = "Stone-To_ores",
     icon = "__StoneToOre__/graphics/assets/ressources/dust-32px.png",
     icon_size = 32,
@@ -152,7 +152,7 @@ data:extend(
     name = "concrete2",
     energy_required = 10,
     enabled = false,
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     ingredients =
     {
       {type = "item", name = "stone-brick", amount = 5},
