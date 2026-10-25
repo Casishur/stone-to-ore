@@ -101,8 +101,8 @@ data:extend({
       {
         production_type = "input",
         pipe_covers = pipecoverspictures(),
-        volume = 20000,
-        pipe_connections = {{ flow_direction="input-output", direction = defines.direction.north, position = {0, -1} }},
+        volume = 40000,
+        pipe_connections = {{ flow_direction="input", direction = defines.direction.north, position = {0, -1} }},
         secondary_draw_orders = { north = -1 }
       },
 
@@ -216,8 +216,10 @@ data:extend({
         percent = 80
       }
     },
-    collision_box = {{-1.5, -1.5}, {1.5, 1.5}},
+    collision_box = {{-1.25, -1.25}, {1.25, 1.25}},
     selection_box = {{-1.5, -1.5}, {1.5, 1.5}},
+    tile_width = 3,
+    tile_height = 3,
 
     crafting_categories = {"Stone-To_ores"},
     result_inventory_size = 2,
