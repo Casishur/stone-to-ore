@@ -80,12 +80,22 @@ verbessert	:der Evaporator hat nun eine verschmutzungs absorption von -15 anstel
 hinzugefügt	:Alternatives Beton Rezept, anstelle von 2 Eisen Erz werden 50 Steinstaub benötigt
 Hinzugefügt	:Zahnrad Maschine, Barrengießerrei und Evaporator können nun wieder Module verwenden	
 ---------------------------------------------------------------------------------------------------
+Version 0.2.66
+ 		:update für Factorio 2.1
+		:Rezepte Category --> categories geändert 
+		:hinweis einige Gebäude müssen eventuell abgerissen und neu gebaut werden, da sie
+		versuchen ein nicht existentes Produkt herzustellen. dies betrifft
+		Evaporatoren
+		Zahnradmaschine
 
+		
 ---------------------------------------------------------------------------------------------------
 
+Version 0.2.67
 
+Behoben 	:Die Kollisionsbox des Gearmakers wurde angepasst, um eine korrekte 3×3-Platzierung und Ausrichtung mit benachbarten Maschinen zu ermöglichen.
 
-
+---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
 Version  0.0.31
 Steam is now required
@@ -170,5 +180,27 @@ improved: the evaporator now has a pollution absorption of -15 instead of -5. Ca
 	  Efficiency modules lower it to a minimum of -3/m.
 Added 	:Alternative concrete recipe, instead of iron ore 50 stone dust is needed
 Added 	:Gear machine, ingot forge and evaporator can now use modules again
+
+---------------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------------
+Version 0.2.66 (Factorio 2.1)
+
+Updated for Factorio 2.1
+- Changed recipe prototype field "category" to "categories".
+
+Known issue:
+- Some existing machines may need to be dismantled and rebuilt
+  after updating from Factorio 2.0.
+
+Affected machines:
+- Evaporator
+- Gear Maker
+
+Newly placed machines work normally.
+---------------------------------------------------------------------------------------------------
+
+Version 0.2.67 
+Fixed: Adjusted Gearmaker collision box to allow proper 3×3 placement and alignment with adjacent machines.
 
 ---------------------------------------------------------------------------------------------------
