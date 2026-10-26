@@ -1,6 +1,5 @@
 # stone-to-ore
 
-# StoneToOre
 
 **Transform stone to ...**
 
