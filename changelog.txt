@@ -96,6 +96,9 @@ Version 0.2.67
 Behoben 	:Die Kollisionsbox des Gearmakers wurde angepasst, um eine korrekte 3×3-Platzierung und Ausrichtung mit benachbarten Maschinen zu ermöglichen.
 
 ---------------------------------------------------------------------------------------------------
+Version 0.2.68 
+Fixed: Die Wasser aufnahme der Evaporatoren wurde geändert (flow_direction = "input-output" --> flow_direction = "input")
+---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
 Version  0.0.31
 Steam is now required
@@ -202,5 +205,9 @@ Newly placed machines work normally.
 
 Version 0.2.67 
 Fixed: Adjusted Gearmaker collision box to allow proper 3×3 placement and alignment with adjacent machines.
+
+---------------------------------------------------------------------------------------------------
+Version 0.2.68 
+Fixed: changed fluid behavior from Evaporator (flow_direction = "input-output" --> flow_direction = "input")
 
 ---------------------------------------------------------------------------------------------------
