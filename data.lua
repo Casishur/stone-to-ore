@@ -11,3 +11,10 @@ require("prototypes.categories.ammo-category")
 require("prototypes.sounds.demo-gunshot-sounds")
 require("prototypes.item.evaporator.evaporator")
 require("prototypes.item.saw.saw-projectiles")
+require("prototypes.item.items.item-list")
+require("prototypes.item.items.alien-loot")
+require("prototypes.sto-alternate-recipes")
+
+local lab = data.raw["lab"]["lab"]
+
+table.insert(lab.inputs, "alien-fragment")
