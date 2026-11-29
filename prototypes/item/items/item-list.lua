@@ -8,7 +8,9 @@ data:extend({
     subgroup = "Stone-To_ores",
     order = "f[Stone-To_ores]",
     weight = 2 * kg,
-    stack_size = 500
+    stack_size = 500,
+
+    flags = {"always-show"}
   },
     {
     type = "item",
