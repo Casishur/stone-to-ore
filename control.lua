@@ -17,12 +17,12 @@ script.on_event(defines.events.on_entity_died, function(event)
 
     local entity = event.entity
 
-    -- Nur unsere Alien-Nester berÃ¼cksichtigen
+    -- Nur unsere Alien-Nester berücksichtigen
     if not is_alien_nest(entity) then
         return
     end
 
-    -- Welche Fraktion hat das Nest zerstÃ¶rt?
+    -- Welche Fraktion hat das Nest zerstört?
     local force = event.force
 
     if not force then
@@ -36,7 +36,7 @@ script.on_event(defines.events.on_entity_died, function(event)
         return
     end
 
-    -- ZÃ¤hler fÃ¼r diese Fraktion initialisieren
+    -- Zähler für diese Fraktion initialisieren
     storage.alien_nest_kills = storage.alien_nest_kills or {}
 
     local force_index = force.index

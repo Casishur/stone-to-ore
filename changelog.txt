@@ -108,6 +108,14 @@ packed coal
 Artilery shell  (verwendet das Factorio Rezept plus packed coal)
 ---------------------------------------------------------------------------------------------------
 
+Hotfix:
+Alien-Fragmente konnten bisher nicht in Anforderungskisten ausgewählt werden. Dieses Problem wurde behoben.
+
+Lizenzänderung:
+Die Lizenz von StoneToOre wurde von MIT auf Mozilla Public License 2.0 (MPL 2.0) geändert.
+Bereits unter MIT veröffentlichte Versionen behalten ihre bisherigen Lizenzbedingungen.
+---------------------------------------------------------------------------------------------------
+
 
 
 
@@ -237,4 +245,11 @@ Pure iron ingots
 Pure copper ingots
 Packed coal
 Artillery shell (uses the Factorio recipe plus packed coal)
+---------------------------------------------------------------------------------------------------
+Hotfix:
+Fixed an issue where Alien Fragments could not be selected in requester chests.
 
+License Change:
+Changed the StoneToOre license from MIT to Mozilla Public License 2.0 (MPL 2.0).
+
+Previously released versions under the MIT License retain their original licensing terms.
