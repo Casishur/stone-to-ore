@@ -116,3 +116,8 @@ Neue Technologien schalten zusätzliche Anlagen und Rezepte frei. Einige der Roh
 StoneToOre wird weiterentwickelt. Neue Funktionen, Balancing-Anpassungen und technische Verbesserungen sind für zukünftige Versionen möglich.
 
 Änderungen zwischen den Versionen sind in der Datei `changelog.txt` dokumentiert.
+
+
+
+Source code: MIT License
+Graphics and 3D assets: © Casishur. All rights reserved
