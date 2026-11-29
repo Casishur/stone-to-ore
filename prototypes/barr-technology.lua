@@ -94,8 +94,186 @@ data:extend({
     upgrade = true,
     order = "e-c-c-a"
   },
+  -- alt recipe eintritt, um alt rezepte freizuschalten
 
 
+  -- Alien-Forschung: 10 Nester zerstören
+  {
+    type = "technology",
+    name = "alien-discovery",
+    icon = "__StoneToOre__/graphics/icons/alien-fragment.png",
+    icon_size = 64,
+
+    prerequisites = {},
+
+    research_trigger = {
+      type = "scripted",
+      trigger_description = {
+        "technology-description.alien-fragments-trigger"
+      }
+    },
+
+    effects = {},
+    order = "e-c-c-a"
+  },
+
+  -- Alien-Fragmente erforschen
+  {
+    type = "technology",
+    name = "alien-fragments",
+    icon = "__StoneToOre__/graphics/icons/alien-fragment.png",
+    icon_size = 64,
+
+    prerequisites = {"alien-discovery"},
+
+    effects = {},
+
+    unit = {
+      count = 100,
+      ingredients = {
+        {"automation-science-pack", 1},
+        {"logistic-science-pack", 1},
+        {"chemical-science-pack", 1},
+        {"alien-fragment", 1}
+      },
+      time = 30
+    },
+
+    order = "e-c-c-b"
+  },
+
+  -- Alternative Rezepte
+
+
+  -- alt recipes
+ {
+    type = "technology",
+    name = "pure-iron-ingot",
+    icon_size = 128,
+    icon = "__StoneToOre__/graphics/assets/ressources/iron-bar-128px.png",
+    effects = 
+    {
+      {
+        type = "unlock-recipe",
+        recipe = "pure-iron-ingot"
+      }
+    },
+    prerequisites = {"automation", "oil-processing", "iron-gear-maker", "Evaporator" ,"barr-pressing","alien-fragments"},
+    unit =
+    {
+      count = 1450,
+      ingredients = {
+        {"automation-science-pack", 1},
+        {"logistic-science-pack", 1},
+        {"chemical-science-pack", 1},
+        {"space-science-pack", 1},
+        {"alien-fragment", 1},
+      },
+      time = 30,
+    },
+    upgrade = true,
+    order = "e-c-c-a"
+  },
+
+ {
+    type = "technology",
+    name = "pure-copper-ingot",
+    icon_size = 128,
+    icon = "__StoneToOre__/graphics/assets/ressources/copper-bar-128px.png",
+    effects = 
+    {
+      {
+        type = "unlock-recipe",
+        recipe = "pure-copper-ingot"
+      }
+    },
+    prerequisites = {"automation", "oil-processing", "iron-gear-maker", "Evaporator" ,"barr-pressing","alien-fragments"},
+    unit =
+    {
+      count = 1450,
+      ingredients = {
+        {"automation-science-pack", 1},
+        {"logistic-science-pack", 1},
+        {"chemical-science-pack", 1},
+        {"space-science-pack", 1},
+        {"alien-fragment", 1},
+      },
+      time = 30,
+    },
+    upgrade = true,
+    order = "e-c-c-a"
+  },
+  -- packed-coal
+
+{
+    type = "technology",
+    name = "packed-coal",
+    icon = "__StoneToOre__/graphics/assets/ressources/sto_technolgy_packetcoal.png",
+    icon_size = 256,
+
+    prerequisites = {
+        "alien-fragments",
+        "sulfur-processing"
+    },
+
+    effects = {
+        {
+            type = "unlock-recipe",
+            recipe = "packed-coal"
+        }
+    },
+
+    unit = {
+        count = 300,
+        ingredients = {
+            {"automation-science-pack", 1},
+            {"logistic-science-pack", 1},
+            {"chemical-science-pack", 1},
+            {"alien-fragment", 1}
+        },
+        time = 30
+    },
+
+    order = "e-c-c-b"
+},
+{
+    type = "technology",
+    name = "sto-artillery-shell",
+    icon = "__base__/graphics/icons/artillery-shell.png",
+     -- icon_size = 256,
+
+    prerequisites = {
+        "alien-fragments",
+        "sulfur-processing",
+        "artillery",
+        "packed-coal"
+    },
+
+    effects = {
+        {
+            type = "unlock-recipe",
+            recipe = "sto-artillery-shell"
+        }
+    },
+
+    unit = {
+        count = 5000,
+        ingredients = {
+        {"automation-science-pack", 1},
+        {"logistic-science-pack", 1},
+        {"chemical-science-pack", 1},
+        {"military-science-pack", 1},
+        {"metallurgic-science-pack", 1},
+        {"alien-fragment", 1}
+        },
+        time = 30
+    },
+
+    order = "e-c-c-b"
+},
+
+  
+  -- alt recipes end
 
 
   {
@@ -103,17 +281,14 @@ data:extend({
     name = "iron-gear-maker",
     icon_size = 128,
     icon = "__StoneToOre__/graphics/assets/ressources/gear-128px.png",
-    effects =
-    {
+    effects = {
       {
-        type = "unlock-recipe",
-        recipe = "iron-gear-maker"
-      }
-    },
-    {
+          type = "unlock-recipe",
+          recipe = "iron-gear-maker"
+      },
       {
-        type = "unlock-recipe",
-        recipe = "iron-gear-wheel2"
+          type = "unlock-recipe",
+          recipe = "iron-gear-wheel2"
       }
     },
     prerequisites = {"steel-processing", "logistic-science-pack"},
