@@ -17,12 +17,12 @@ script.on_event(defines.events.on_entity_died, function(event)
 
     local entity = event.entity
 
-    -- Nur unsere Alien-Nester berücksichtigen
+    -- Nur unsere Alien-Nester berÃ¼cksichtigen
     if not is_alien_nest(entity) then
         return
     end
 
-    -- Welche Fraktion hat das Nest zerstört?
+    -- Welche Fraktion hat das Nest zerstÃ¶rt?
     local force = event.force
 
     if not force then
@@ -36,7 +36,7 @@ script.on_event(defines.events.on_entity_died, function(event)
         return
     end
 
-    -- Zähler für diese Fraktion initialisieren
+    -- ZÃ¤hler fÃ¼r diese Fraktion initialisieren
     storage.alien_nest_kills = storage.alien_nest_kills or {}
 
     local force_index = force.index
@@ -47,8 +47,8 @@ script.on_event(defines.events.on_entity_died, function(event)
     local kills = storage.alien_nest_kills[force_index]
 
     -- Fortschritt anzeigen
-    force.print("Alien-Nester zerstört: "
-        .. kills .. "/" .. REQUIRED_NESTS)
+    force.print("Alien nests destroyed: "
+        .. kills .. "/" .. 10)
 
     -- Ziel erreicht?
     if kills >= REQUIRED_NESTS then
@@ -56,8 +56,8 @@ script.on_event(defines.events.on_entity_died, function(event)
         force.script_trigger_research("alien-discovery")
 
         force.print(
-            "Alien-Entdeckung abgeschlossen! "
-            .. "Alien-Fragmente können jetzt erforscht werden."
+            "Alien Discovery completed! "
+            .. "Alien Fragments can now be researched."
         )
     end
 end)
