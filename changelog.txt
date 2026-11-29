@@ -98,6 +98,14 @@ Behoben 	:Die Kollisionsbox des Gearmakers wurde angepasst, um eine korrekte 3×
 ---------------------------------------------------------------------------------------------------
 Version 0.2.68 
 Fixed: Die Wasser aufnahme der Evaporatoren wurde geändert (flow_direction = "input-output" --> flow_direction = "input")
+note: es wurden mehrere alternativ Rezepte hinzugefügt, sie kann man optional verwenden, ist kein muss
+Alien-fragments oder auch als Alien-Artefakt aus factorio 0.15 wurden beigefügt. sie kann man wie damals beim zerstören von Nester bekommen. dessen loot hat von anfang an Quality.
+diese alien-fragments werden für die forschung der alternativ Rezepte verwendet.
+neue alternativ Rezepte für diese version.
+pure iron ingots 
+pure copper ingots
+packed coal
+Artilery shell  (verwendet das Factorio Rezept plus packed coal)
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
 Version  0.0.31
