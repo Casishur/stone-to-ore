@@ -107,7 +107,7 @@ pure copper ingots
 packed coal
 Artilery shell  (verwendet das Factorio Rezept plus packed coal)
 ---------------------------------------------------------------------------------------------------
-
+Version 0.2.68
 Hotfix:
 Alien-Fragmente konnten bisher nicht in Anforderungskisten ausgewählt werden. Dieses Problem wurde behoben.
 
@@ -246,6 +246,8 @@ Pure copper ingots
 Packed coal
 Artillery shell (uses the Factorio recipe plus packed coal)
 ---------------------------------------------------------------------------------------------------
+
+Version 0.2.68
 Hotfix:
 Fixed an issue where Alien Fragments could not be selected in requester chests.
 
