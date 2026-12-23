@@ -236,41 +236,7 @@ data:extend({
 
     order = "e-c-c-b"
 },
-{
-    type = "technology",
-    name = "sto-artillery-shell",
-    icon = "__base__/graphics/icons/artillery-shell.png",
-     -- icon_size = 256,
 
-    prerequisites = {
-        "alien-fragments",
-        "sulfur-processing",
-        "artillery",
-        "packed-coal"
-    },
-
-    effects = {
-        {
-            type = "unlock-recipe",
-            recipe = "sto-artillery-shell"
-        }
-    },
-
-    unit = {
-        count = 5000,
-        ingredients = {
-        {"automation-science-pack", 1},
-        {"logistic-science-pack", 1},
-        {"chemical-science-pack", 1},
-        {"military-science-pack", 1},
-        {"metallurgic-science-pack", 1},
-        {"alien-fragment", 1}
-        },
-        time = 30
-    },
-
-    order = "e-c-c-b"
-},
 
   
   -- alt recipes end
@@ -334,3 +300,42 @@ data:extend({
   }
 
 })
+
+
+if mods["space-age"] then
+    data:extend({
+        {
+    type = "technology",
+    name = "sto-artillery-shell",
+    icon = "__base__/graphics/icons/artillery-shell.png",
+     -- icon_size = 256,
+
+    prerequisites = {
+        "alien-fragments",
+        "sulfur-processing",
+        "artillery",
+        "packed-coal"
+    },
+
+    effects = {
+        {
+            type = "unlock-recipe",
+            recipe = "sto-artillery-shell"
+        }
+    },
+
+    unit = {
+        count = 5000,
+        ingredients = {
+        {"automation-science-pack", 1},
+        {"logistic-science-pack", 1},
+        {"chemical-science-pack", 1},
+        {"military-science-pack", 1},
+        {"metallurgic-science-pack", 1},
+        {"alien-fragment", 1}
+        },
+        time = 30
+            }
+        }
+    })
+end

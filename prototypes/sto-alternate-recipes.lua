@@ -53,21 +53,26 @@ data:extend({
 
     allow_productivity = true
 },
-{
-  type = "recipe",
-  name = "sto-artillery-shell",
-  categories = {"advanced-crafting"},
-  enabled = false,
-  energy_required = 15,
-  ingredients = {
-      {type = "item", name = "explosive-cannon-shell", amount = 4},
-      {type = "item", name = "radar", amount = 1},
-      {type = "item", name = "explosives", amount = 8},
-      {type = "item", name = "packed-coal", amount = 10}
-  },
-  results = {
-      {type="item", name="artillery-shell", amount=1}}
-  },
+
 }
 )
-
+if mods["space-age"] then
+    data:extend({
+        {
+            type = "recipe",
+            name = "sto-artillery-shell",
+            categories = {"advanced-crafting"},
+            enabled = false,
+            energy_required = 15,
+            ingredients = {
+                {type = "item", name = "explosive-cannon-shell", amount = 4},
+                {type = "item", name = "radar", amount = 1},
+                {type = "item", name = "explosives", amount = 8},
+                {type = "item", name = "packed-coal", amount = 10}
+            },
+            results = {
+                {type = "item", name = "artillery-shell", amount = 1}
+            }
+        }
+    })
+end

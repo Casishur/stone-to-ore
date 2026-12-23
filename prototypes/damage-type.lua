@@ -4,4 +4,4 @@
     type = "damage-type",
     name = "sto-magma"
   }
-{)
+})
