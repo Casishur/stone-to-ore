@@ -8,8 +8,13 @@ local function is_alien_nest(entity)
         and (
             entity.name == "biter-spawner"
             or entity.name == "spitter-spawner"
-            or entity.name == "gleba-spawner"
-            or entity.name == "gleba-spawner-small"
+            or (
+                script.active_mods["space-age"]
+                and (
+                    entity.name == "gleba-spawner"
+                    or entity.name == "gleba-spawner-small"
+                )
+            )
         )
 end
 

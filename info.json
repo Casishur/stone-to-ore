@@ -1,9 +1,9 @@
 {
   "name": "StoneToOre",
-  "version": "0.2.69",
+  "version": "0.2.70",
   "title": "StoneToOre - transform stone to",
   "author": "casishur",
   "factorio_version": "2.1",
-  "dependencies": [ "base >= 0.17" ],
+  "dependencies": [ "base >= 0.17","? space-age" ],
   "description": "In verwendung von Steine kann man alle Erze erzeugen."
 }
